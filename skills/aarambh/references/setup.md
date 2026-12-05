@@ -20,7 +20,11 @@ address or ID numbers.
 
 Read `professions.md`. Suggest at most three skills, each with one line saying what it
 will do for them. If their work is not listed, build the suggestions from their tasks.
-Mark one to start with. Ask them to say yes, or to say what to change.
+Mark one to start with. If you are in the Claude app, also tell them which built-in document
+skills will help; those need no setup. Ask them to say yes, or to say what to change.
+
+Then offer ready-made skills for their profession: read `install.md` and follow it. Their
+own skill can be created whether or not they install any.
 
 ## 3. Create the first skill
 
@@ -60,7 +64,7 @@ Then save it, depending on where you are:
 - **Neither:** show the text and guide them to save and upload it.
 
 Never say a skill is installed until you saved it yourself or they confirm the upload.
-Do not download or install skills from other websites.
+Do not download or install skills from other websites, except as described in `install.md`.
 
 ## 4. Test it and note it
 

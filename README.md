@@ -45,6 +45,8 @@ An example of how it can go:
 
 ### Claude app
 
+> Uploading your own skill in the Claude app needs a Pro, Max, Ultra, Team or Enterprise plan with code execution turned on.
+
 1. On this page, click **Code**, then **Download ZIP**.
 2. Open the downloaded file and choose **Extract all**.
 3. Open the `skills` folder. Right-click the `aarambh` folder and compress it to a ZIP file.
@@ -104,20 +106,94 @@ You can also just ask, for example `Hindi please`. Aarambh continues from where 
 
 ## Starter skills by profession
 
-| Profession | Skills Aarambh may suggest |
-|---|---|
-| Teacher | Lesson plans, question papers, messages to parents |
-| Student | Explaining topics, study timetable, practice questions |
-| Shop owner / small business | Customer messages, offers, sales and stock notes |
-| Farmer | Season planning, expense notes, scheme documents |
-| Office / admin worker | Emails and letters, meeting notes, spreadsheet help |
-| Health worker | Patient-friendly explanations, visit schedules, report drafts |
-| Accountant / bookkeeper | Client reminders, explaining reports, checklists |
-| Freelancer / creator | Proposals, content ideas, follow-up messages |
-| Homemaker | Meal planning, household budget notes, applications |
-| Job seeker | Resume, application letters, interview practice |
+Each profession needs two kinds of skills:
+
+- **Your own skills**, which Aarambh creates with you. Start with the first one in your row.
+- **Built-in skills** for Word, Excel, PowerPoint and PDF files. They come with the Claude app
+  and work automatically. They are not available in Claude Code.
+
+The [ai-tools](skills/ai-tools/SKILL.md) skill is useful for every beginner.
+
+### Education
+
+| Profession | Your own skills (created with you) | Built-in |
+|---|---|---|
+| School teacher | `question-paper`, `lesson-plan`, `parent-message` | Word, PDF, PowerPoint |
+| Tutor / coaching class | `practice-sheet`, `progress-note`, `class-schedule` | Word, Excel, PDF |
+| Student | `topic-explainer`, `study-timetable`, `practice-quiz` | Word, PDF, PowerPoint |
+| Job seeker | `resume-builder`, `job-letter`, `interview-practice` | Word, PDF |
+
+### Business and sales
+
+| Profession | Your own skills (created with you) | Built-in |
+|---|---|---|
+| Shop owner / small business | `customer-message`, `offer-text`, `stock-notes` | Excel, Word |
+| Food business / home caterer | `menu-card`, `order-tracker`, `costing-sheet` | Excel, Word, PDF |
+| Sales / marketing worker | `sales-pitch`, `follow-up`, `campaign-plan` | PowerPoint, Excel, Word |
+| Real estate agent | `property-listing`, `visit-follow-up`, `lead-tracker` | Word, Excel, PDF |
+
+### Office and professional
+
+| Profession | Your own skills (created with you) | Built-in |
+|---|---|---|
+| Office / admin worker | `office-letter`, `meeting-notes`, `sheet-helper` | Word, Excel, PowerPoint, PDF |
+| HR / recruiter | `job-post`, `interview-questions`, `staff-notice` | Word, Excel, PDF |
+| Accountant / bookkeeper | `payment-reminder`, `report-explainer`, `filing-checklist` | Excel, PDF, Word |
+| Lawyer / legal assistant | `case-notes`, `draft-letter`, `date-checklist` | Word, PDF |
+| Software developer | `code-explainer`, `test-writer`, `project-docs` | Word, PDF |
+
+### Health and community
+
+| Profession | Your own skills (created with you) | Built-in |
+|---|---|---|
+| Health worker | `patient-explainer`, `visit-schedule`, `report-draft` | Word, Excel, PDF |
+| NGO / social worker | `field-report`, `funding-proposal`, `awareness-message` | Word, PowerPoint, Excel |
+
+### Skilled and field work
+
+| Profession | Your own skills (created with you) | Built-in |
+|---|---|---|
+| Farmer | `season-plan`, `farm-expense`, `scheme-explainer` | Excel, PDF |
+| Electrician / plumber / technician | `job-estimate`, `work-bill`, `customer-update` | Word, Excel, PDF |
+| Tailor / artisan | `order-book`, `price-quote`, `product-description` | Excel, Word |
+| Beautician / salon owner | `appointment-plan`, `service-menu`, `salon-offer` | Excel, Word |
+| Driver / delivery partner | `trip-expense`, `complaint-letter`, `document-reminder` | Excel, PDF |
+
+### Home and independent work
+
+| Profession | Your own skills (created with you) | Built-in |
+|---|---|---|
+| Homemaker | `meal-plan`, `home-budget`, `form-helper` | Excel, Word, PDF |
+| Freelancer / content creator | `proposal-writer`, `content-ideas`, `invoice-follow-up` | Word, Excel, PowerPoint |
 
 Your work is not listed? Just describe it. Aarambh builds suggestions from your tasks.
+
+## Ready-made skills
+
+If you use a **Pro, Max, Ultra, Team or Enterprise** plan, Aarambh can also help you install
+popular ready-made skills for your profession. It asks your plan, shows who made each skill
+and how many GitHub stars its repository has, and installs one only after you say yes.
+
+| Plugin | Made by | Stars | Adds |
+|---|---|---|---|
+| [`document-skills`](https://github.com/anthropics/skills) | Anthropic | 204k | Word, Excel, PowerPoint and PDF files |
+| [`example-skills`](https://github.com/anthropics/skills) | Anthropic | 204k | writing documents together, design and creating skills |
+| [`productivity`](https://github.com/anthropics/knowledge-work-plugins) | Anthropic | 37k | tasks and daily planning |
+| [`small-business`](https://github.com/anthropics/knowledge-work-plugins) | Anthropic | 37k | invoices, cash flow, stock, customers and posts |
+| [`sales`](https://github.com/anthropics/knowledge-work-plugins) | Anthropic | 37k | call preparation, follow-ups and pipeline |
+| [`marketing`](https://github.com/anthropics/knowledge-work-plugins) | Anthropic | 37k | content and campaign planning |
+| [`human-resources`](https://github.com/anthropics/knowledge-work-plugins) | Anthropic | 37k | recruiting, onboarding and policies |
+| [`finance`](https://github.com/anthropics/knowledge-work-plugins) | Anthropic | 37k | accounting and financial statements |
+| [`legal`](https://github.com/anthropics/knowledge-work-plugins) | Anthropic | 37k | contract review and legal drafts |
+| [`engineering`](https://github.com/anthropics/knowledge-work-plugins) | Anthropic | 37k | code review and technical decisions |
+| [`operations`](https://github.com/anthropics/knowledge-work-plugins) | Anthropic | 37k | process notes and planning |
+| [`law-student`](https://github.com/anthropics/claude-for-legal) | Anthropic | 10k | case briefs, outlines and exam practice |
+| [`marketing-skills`](https://github.com/coreyhaines31/marketingskills) | Community | 64k | copywriting, SEO and growth |
+| [`humanizer`](https://github.com/blader/humanizer) | Community | 77k | making writing sound natural |
+
+Stars are for the whole repository, checked on 5 December 2026, and show popularity, not
+safety. These projects are maintained by others under their own licenses. See the
+[full catalog by profession](skills/aarambh/references/catalog.md).
 
 ## What is included
 
@@ -177,7 +253,7 @@ Aarambh/
 3. List the file in `SKILL.md`, and add the language to its `description`.
 
 **Add a profession:** add a row to
-[professions.md](skills/aarambh/references/professions.md) and to the table above.
+[professions.md](skills/aarambh/references/professions.md) and to the matching table above.
 
 ## License
 
