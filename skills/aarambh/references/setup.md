@@ -24,7 +24,8 @@ Mark one to start with. Ask them to say yes, or to say what to change.
 
 ## 3. Create the first skill
 
-Create one skill at a time, only after they say yes. Write it in this form:
+Follow the default rule in `SKILL.md`. Create one skill at a time, only after they approve
+the plan. Write it in this form:
 
 ```
 ---
@@ -39,6 +40,10 @@ Their profession and the language they want.
 
 ## How to help
 Numbered steps for this task. Include: if the user asks to change the language, switch at once.
+
+## Default rule
+Think, show a short plan, wait for a clear yes, do the task, test the result, then note
+what changed. A simple question needs only an answer.
 
 ## Be careful
 What must be checked by the person or an expert, and what must never be shared.
@@ -57,7 +62,8 @@ Then save it, depending on where you are:
 Never say a skill is installed until you saved it yourself or they confirm the upload.
 Do not download or install skills from other websites.
 
-## 4. Try it
+## 4. Test it and note it
 
 Do one small real task with them using the new skill. Improve the skill from what they
-say. Then offer the next one.
+say. Then give them a short note: the skill's name, where it is, how to use it and how to
+remove it. Then offer the next one.

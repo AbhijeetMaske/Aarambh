@@ -72,6 +72,21 @@ Open a new chat and type one of these:
 | हिन्दी | `aarambh, मेरे काम के लिए Claude set up करो` |
 | मराठी | `aarambh, माझ्या कामासाठी Claude set up करा` |
 
+## How Aarambh works on a task
+
+Every time Aarambh makes or changes something for you, it follows the same order:
+
+| Step | What it means for you |
+|---|---|
+| 1. Think | It works out what you need and asks if something is missing |
+| 2. Plan | It shows what it will do, and any risk or cost |
+| 3. Your approval | Nothing happens until you say yes |
+| 4. Execute | It does only what you approved |
+| 5. Test | It checks the result and tells you what it could not check |
+| 6. Update notes | It records what changed, how to use it and how to undo it |
+
+If you only ask a question, it simply answers.
+
 ## Choose or change your language
 
 Aarambh asks for your language before anything else. Reply with the number or the name.

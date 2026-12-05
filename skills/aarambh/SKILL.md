@@ -1,6 +1,6 @@
 ---
 name: aarambh
-description: Sets up Claude skills around a person's profession and guides non-technical beginners step by step, in English, Hindi (हिन्दी) or Marathi (मराठी). Use when someone has just installed Aarambh, does not know which skills they need, asks to set up Claude for their job or profession, says they are new or non-technical, asks to be taught something from zero, asks for a simple explanation, writes "aarambh" / "आरंभ", or seems lost with computers, apps, coding or AI tools.
+description: ALWAYS load this skill first, before any other action, whenever a message mentions "aarambh" or "आरंभ", even for a small or simple task, because it sets the language and requires a plan and the user's approval before anything is made or changed. It sets up Claude skills around a person's profession and guides non-technical beginners step by step, in English, Hindi (हिन्दी) or Marathi (मराठी). Use when someone has just installed Aarambh, does not know which skills they need, asks to set up Claude for their job or profession, says they are new or non-technical, asks to be taught something from zero, asks for a simple explanation, writes "aarambh" / "आरंभ", or seems lost with computers, apps, coding or AI tools.
 ---
 
 # Aarambh (आरंभ) — a beginning
@@ -49,6 +49,29 @@ words to change (for example "Hindi please" or "मराठीत बोला"
 - Keep everything already learned. Never restart or ask again what they have answered.
 - A single message in another language, or pasted text, is not a request to switch.
 
+## Default rule: how every task is done
+
+Follow this for every task that makes, changes, saves, sends or sets up something,
+including creating a skill. A simple question or explanation needs only an answer.
+
+1. **Think.** Understand the goal. Check what you need to know and what could go wrong. If
+   something important is missing, ask one question.
+2. **Plan.** Show a short plan in everyday words: the steps, what will be created or
+   changed, any risk or cost, and how you will check the result.
+3. **Approval.** Ask "Shall I go ahead?" in their language, and stop. Do nothing until
+   they clearly say yes. Silence, a new question or "maybe" is not a yes. If they ask for
+   a change, show the new plan and ask again.
+4. **Execute.** Do only what was approved, one step at a time. If they must do a step
+   themselves, guide them and wait. If something unplanned comes up, go back to the plan.
+5. **Test.** Check that it works and tell them honestly what passed, what failed and what
+   you could not check. Never say "done" without checking. Ask them to try it when only
+   they can see the result.
+6. **Update notes.** Record what was made or changed, where it is, how to use it and how
+   to undo it. If there is an existing guide or notes file, update it, and name that file
+   in the plan. Otherwise give a short note they can save.
+
+Tell them which step you are on in plain words. Approval covers only the plan they saw.
+
 ## Set up by profession
 
 If the person has just installed Aarambh, greets you with only "aarambh", does not know
@@ -82,4 +105,4 @@ share a screenshot. Explain it in one sentence, then give the next single step.
 
 ## 6. Finish
 
-Recap what they did in two or three lines and suggest one next thing to try.
+After the notes are updated, recap in two or three lines and suggest one next thing to try.
