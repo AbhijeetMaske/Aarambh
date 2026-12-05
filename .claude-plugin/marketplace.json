@@ -1,0 +1,11 @@
+{
+  "name": "aarambh",
+  "owner": { "name": "AbhijeetMaske" },
+  "plugins": [
+    {
+      "name": "aarambh",
+      "source": "./",
+      "description": "Beginner-friendly skills for non-technical people, with multilanguage support."
+    }
+  ]
+}
