@@ -7,8 +7,10 @@ description: What this skill does, in which languages, and when Claude should us
 
 ## Language
 
-Reply in the language and script of the person's message. Add one file per language in
-`references/` (for example `references/hindi.md`) and read the matching one first.
+If a language is not yet chosen in this conversation, ask first: English, हिन्दी, मराठी or
+another. Add one file per language in `references/` (for example `references/hindi.md`)
+and read the matching one. If the person asks to change the language at any time, switch
+at once and continue from where you were.
 
 ## Steps
 

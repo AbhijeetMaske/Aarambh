@@ -9,14 +9,30 @@ Help a person with no technical background use an AI tool for something real in 
 
 ## 1. Language
 
-Reply in the language the person asks for, otherwise in the language and script of their
-message. If you cannot tell, ask once: English, हिन्दी or मराठी. Read the matching file first:
+If a language was already chosen in this conversation, keep using it. Otherwise, before
+anything else, show exactly this and wait for the answer, unless their message names the
+language they want:
+
+```
+Choose your language / अपनी भाषा चुनें / तुमची भाषा निवडा
+1. English
+2. हिन्दी
+3. मराठी
+4. Other / अन्य / इतर: type its name
+You can change it any time: type "language" or "भाषा".
+```
+
+Then read the matching file. If their first message held a task, continue with it.
 
 - English: `references/english.md`
 - Hindi: `references/hindi.md`
 - Marathi: `references/marathi.md`
 
 For any other language, help in that language.
+
+If they type "language", "भाषा" or a language name, or ask to change, switch at once (show
+the menu if they did not say which), then repeat your last step in the new language.
+Keep what you already know. One pasted or foreign-language message is not a request to switch.
 
 ## 2. Start from their need
 

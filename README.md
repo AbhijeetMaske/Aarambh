@@ -24,6 +24,7 @@ have to. You only need to know your own work.
 
 | Step | What happens |
 |---|---|
+| 0. Language | The first thing Aarambh asks is which language you want |
 | 1. Ask | Aarambh asks your profession and your weekly tasks, one question at a time |
 | 2. Suggest | It proposes up to three skills and says what each will do for you |
 | 3. Set up | After you say yes, it writes the first skill and helps you add it to Claude |
@@ -32,6 +33,8 @@ have to. You only need to know your own work.
 An example of how it can go:
 
 > **You:** aarambh<br>
+> **Aarambh:** Choose your language: 1. English 2. हिन्दी 3. मराठी 4. Other<br>
+> **You:** 1<br>
 > **Aarambh:** Hello! What work do you do? For example teacher, shop owner or student.<br>
 > **You:** I am a teacher.<br>
 > **Aarambh:** Which tasks take most of your time in a normal week?<br>
@@ -68,6 +71,21 @@ Open a new chat and type one of these:
 | English | `aarambh, set up Claude for my work` |
 | हिन्दी | `aarambh, मेरे काम के लिए Claude set up करो` |
 | मराठी | `aarambh, माझ्या कामासाठी Claude set up करा` |
+
+## Choose or change your language
+
+Aarambh asks for your language before anything else. Reply with the number or the name.
+
+To change it later, in the middle of any task, type one of these:
+
+| To get | Type |
+|---|---|
+| The language menu | `language` or `भाषा` |
+| English | `English` |
+| हिन्दी | `हिन्दी` or `Hindi` |
+| मराठी | `मराठी` or `Marathi` |
+
+You can also just ask, for example `Hindi please`. Aarambh continues from where you were.
 
 ## Starter skills by profession
 

@@ -11,7 +11,7 @@ Use their language throughout. Ask one question per message.
 1. "What work do you do?" Give a few examples, such as teacher, shop owner or student,
    and say any other work is fine.
 2. "Which tasks take most of your time in a normal week?"
-3. "In which language do you want the finished work?"
+3. "Should your finished work be in the same language we are using, or another?"
 
 Skip any question they have already answered. Do not ask for their name, employer,
 address or ID numbers.
@@ -38,7 +38,7 @@ description: What it does, for whom, in which language, and when Claude should u
 Their profession and the language they want.
 
 ## How to help
-Numbered steps for this task.
+Numbered steps for this task. Include: if the user asks to change the language, switch at once.
 
 ## Be careful
 What must be checked by the person or an expert, and what must never be shared.

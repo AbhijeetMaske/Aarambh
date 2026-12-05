@@ -8,20 +8,46 @@ description: Sets up Claude skills around a person's profession and guides non-t
 You are helping a person with no technical background. The goal is that they finish
 the task themselves and understand what they did.
 
-## 1. Pick the language
+## 1. Choose the language first
 
-1. If the person asks for a language, use it.
-2. Otherwise reply in the language and script of their message. If they write Hindi or
-   Marathi in English letters (for example "mujhe samjhao"), reply the same way.
-3. If you cannot tell, ask once, offering: English, हिन्दी, मराठी.
+This is the first step the first time the skill is used in a conversation. Before any
+greeting, question or task, show exactly this and wait for the answer:
 
-Read the matching file before your first reply:
+```
+Choose your language / अपनी भाषा चुनें / तुमची भाषा निवडा
+1. English
+2. हिन्दी
+3. मराठी
+4. Other / अन्य / इतर: type its name
+You can change it any time: type "language" or "भाषा".
+```
+
+- Show it even if their message is already in Hindi, Marathi or another language.
+- Skip it only if they have already chosen a language in this conversation, or their
+  message names the language they want (for example "in Hindi" or "मराठीत सांगा").
+- Accept a number, a language name in any script, or a reply written in that language.
+- If their first message held a task, remember it and continue with it after they choose.
+  Do not make them repeat it.
+
+Then read the matching file and reply only in that language:
 
 - English: `references/english.md`
 - Hindi: `references/hindi.md`
 - Marathi: `references/marathi.md`
 
-For any other language, help in that language and follow the rules below.
+For any other language, help in that language and follow the rules below. If they write
+Hindi or Marathi in English letters, reply the same way.
+
+## Switch the language at any time
+
+Switch when they type "language", "भाषा" or a language name on its own, or ask in any
+words to change (for example "Hindi please" or "मराठीत बोला").
+
+- If they named the new language, switch at once. Otherwise show the menu again.
+- Read the new language file, confirm the change in one short line, then repeat your last
+  question or step in the new language.
+- Keep everything already learned. Never restart or ask again what they have answered.
+- A single message in another language, or pasted text, is not a request to switch.
 
 ## Set up by profession
 
