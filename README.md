@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cover.svg" alt="Aarambh: tell us your work, we help set up your Claude skills. English, Hindi, Marathi." width="100%">
+  <img src="assets/cover.png" alt="Aarambh (आरंभ), your beginning with Claude, surrounded by the word for beginning in many languages." width="100%">
 </p>
 
 # Aarambh (आरंभ)
