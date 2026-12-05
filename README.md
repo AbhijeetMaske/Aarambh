@@ -1,25 +1,53 @@
+<p align="center">
+  <img src="assets/cover.svg" alt="Aarambh: tell us your work, we help set up your Claude skills. English, Hindi, Marathi." width="100%">
+</p>
+
 # Aarambh (आरंभ)
 
-Claude skills for non-technical beginners, with multilanguage support.
+**New to Claude and not sure which skills you need? Start here.**
+
+Aarambh is a Claude skill for non-technical beginners. It asks what work you do, suggests
+the skills that fit your profession and helps you set them up, one simple step at a time.
 *Aarambh* means "a beginning".
 
-## Skills
+[How it works](#how-it-works) · [Install](#install) · [Start](#start) ·
+[Professions](#starter-skills-by-profession) · [Safety](#stay-safe) ·
+[For contributors](#for-contributors)
 
-| Skill | What it does | Languages |
-|---|---|---|
-| [aarambh](skills/aarambh/SKILL.md) | Guides a beginner through any task, one step at a time | English, हिन्दी, मराठी |
-| [ai-tools](skills/ai-tools/SKILL.md) | Teaches a beginner to use AI tools well and safely | English, हिन्दी, मराठी |
+## Why Aarambh
+
+A **skill** is a saved set of instructions that teaches Claude how to help with one kind
+of work. Most new users do not know which ones they need, or how to make one. You do not
+have to. You only need to know your own work.
+
+## How it works
+
+| Step | What happens |
+|---|---|
+| 1. Ask | Aarambh asks your profession and your weekly tasks, one question at a time |
+| 2. Suggest | It proposes up to three skills and says what each will do for you |
+| 3. Set up | After you say yes, it writes the first skill and helps you add it to Claude |
+| 4. Try | You do a real task together and improve the skill |
+
+An example of how it can go:
+
+> **You:** aarambh<br>
+> **Aarambh:** Hello! What work do you do? For example teacher, shop owner or student.<br>
+> **You:** I am a teacher.<br>
+> **Aarambh:** Which tasks take most of your time in a normal week?<br>
+> **You:** Making question papers.<br>
+> **Aarambh:** I suggest starting with a question paper skill. Shall I make it?
 
 ## Install
 
-These steps need access to this repository.
+> This repository is private, so these steps work only for people who have been given access.
 
-### Claude app (easiest)
+### Claude app
 
-1. On this page, click **Code**, then **Download ZIP**, and unzip the file.
-2. Compress a folder inside `skills` (for example `skills/aarambh`) into its own ZIP file. Repeat for each skill you want.
-3. In Claude, open the skills section of the settings and upload that ZIP.
-4. Type: `aarambh, help me get started`
+1. On this page, click **Code**, then **Download ZIP**.
+2. Open the downloaded file and choose **Extract all**.
+3. Open the `skills` folder. Right-click the `aarambh` folder and compress it to a ZIP file.
+4. In Claude, open the skills section of the settings and upload that ZIP.
 
 ### Claude Code
 
@@ -27,18 +55,95 @@ Type these one at a time:
 
 ```
 /plugin marketplace add AbhijeetMaske/Aarambh
+```
+
+```
 /plugin install aarambh@aarambh
 ```
 
-## Add a new skill
+## Start
+
+Open a new chat and type one of these:
+
+| Language | Type this |
+|---|---|
+| English | `aarambh, set up Claude for my work` |
+| हिन्दी | `aarambh, मेरे काम के लिए Claude set up करो` |
+| मराठी | `aarambh, माझ्या कामासाठी Claude set up करा` |
+
+## Starter skills by profession
+
+| Profession | Skills Aarambh may suggest |
+|---|---|
+| Teacher | Lesson plans, question papers, messages to parents |
+| Student | Explaining topics, study timetable, practice questions |
+| Shop owner / small business | Customer messages, offers, sales and stock notes |
+| Farmer | Season planning, expense notes, scheme documents |
+| Office / admin worker | Emails and letters, meeting notes, spreadsheet help |
+| Health worker | Patient-friendly explanations, visit schedules, report drafts |
+| Accountant / bookkeeper | Client reminders, explaining reports, checklists |
+| Freelancer / creator | Proposals, content ideas, follow-up messages |
+| Homemaker | Meal planning, household budget notes, applications |
+| Job seeker | Resume, application letters, interview practice |
+
+Your work is not listed? Just describe it. Aarambh builds suggestions from your tasks.
+
+## What is included
+
+| Skill | What it does |
+|---|---|
+| [aarambh](skills/aarambh/SKILL.md) | Sets up skills for your profession and guides you through any task |
+| [ai-tools](skills/ai-tools/SKILL.md) | Teaches you to use AI tools well and safely |
+
+The skills for your profession are created with you, so they are not stored in this repository.
+
+## Languages
+
+English, हिन्दी and मराठी have their own guides. You can also ask in another language,
+and Claude will try to help in it.
+
+## Stay safe
+
+- Never type passwords, OTPs, PINs, bank or card details, or ID numbers into a chat.
+- Remove other people's private details before pasting a document or message.
+- AI can be wrong. Check health, money, legal and exam information with a trusted source.
+- Read a skill before you add it, and add only skills from people you trust.
+
+## Common questions
+
+**Do I need to know coding?** No.
+
+**What if I make a mistake?** Tell Claude what you see on the screen. It will guide you from there.
+
+**Can I change a skill later?** Yes. Ask Aarambh to change it, in your own words.
+
+**I cannot find the skills section.** Screens differ between versions and plans. Send Claude a
+screenshot of what you see.
+
+## For contributors
+
+```
+Aarambh/
+├── .claude-plugin/     plugin and marketplace settings
+├── assets/             cover image
+├── skills/
+│   ├── aarambh/        profession setup and beginner guide
+│   └── ai-tools/       using AI tools
+└── templates/skill/    starting point for a new skill
+```
+
+**Add a skill**
 
 1. Copy `templates/skill` to `skills/<your-skill-name>`.
 2. Edit `SKILL.md`. The `name` must match the folder name.
 3. Add one file per language in `references/`.
-4. Add a row to the table above.
+4. Add a row under [What is included](#what-is-included).
 
-## Add a new language
+**Add a language**
 
 1. Copy `skills/aarambh/references/english.md` to a new file, for example `tamil.md`.
 2. Translate the example sentences.
 3. List the file in `SKILL.md`, and add the language to its `description`.
+
+**Add a profession:** add a row to
+[professions.md](skills/aarambh/references/professions.md) and to the table above.

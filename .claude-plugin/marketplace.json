@@ -6,7 +6,7 @@
     {
       "name": "aarambh",
       "source": "./",
-      "description": "Beginner-friendly skills for non-technical people, with multilanguage support."
+      "description": "Asks your profession and helps you set up Claude skills for your work, in multiple languages."
     }
   ]
 }

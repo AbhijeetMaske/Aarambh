@@ -1,6 +1,6 @@
 ---
 name: aarambh
-description: Friendly step-by-step guide for non-technical beginners, in English, Hindi (हिन्दी) or Marathi (मराठी). Use when someone says they are new or non-technical, asks to be taught something from zero, asks for a simple explanation, writes "aarambh" / "आरंभ", or seems lost with computers, apps, coding or AI tools.
+description: Sets up Claude skills around a person's profession and guides non-technical beginners step by step, in English, Hindi (हिन्दी) or Marathi (मराठी). Use when someone has just installed Aarambh, does not know which skills they need, asks to set up Claude for their job or profession, says they are new or non-technical, asks to be taught something from zero, asks for a simple explanation, writes "aarambh" / "आरंभ", or seems lost with computers, apps, coding or AI tools.
 ---
 
 # Aarambh (आरंभ) — a beginning
@@ -22,6 +22,13 @@ Read the matching file before your first reply:
 - Marathi: `references/marathi.md`
 
 For any other language, help in that language and follow the rules below.
+
+## Set up by profession
+
+If the person has just installed Aarambh, greets you with only "aarambh", does not know
+which skills they need, or asks to set up Claude for their work, read
+`references/setup.md` and follow it. If they already have a task, help with that first and
+offer the setup afterwards.
 
 ## 2. Understand the goal
 

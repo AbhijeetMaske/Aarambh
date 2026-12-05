@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="520" viewBox="0 0 1280 520" role="img" aria-label="Aarambh: tell us your work, we help set up your Claude skills. English, Hindi, Marathi.">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#17153b"/>
+      <stop offset="1" stop-color="#4a2c5e"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd166"/>
+      <stop offset="1" stop-color="#f3722c"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="1280" height="520" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1280" height="520" fill="url(#sky)"/>
+    <g stroke="#ffd166" stroke-width="6" stroke-linecap="round" opacity="0.5">
+      <path d="M1010 190V130M878 230l-36-48M1142 230l36-48M800 330l-55-24M1220 330l55-24"/>
+    </g>
+    <circle cx="1010" cy="430" r="180" fill="url(#sun)"/>
+    <path d="M0 430Q320 380 640 430T1280 420V520H0Z" fill="#100e2b"/>
+    <g font-family="'Segoe UI', 'Noto Sans', 'Noto Sans Devanagari', 'Nirmala UI', Arial, sans-serif" fill="#ffffff">
+      <text x="80" y="150" font-size="104" font-weight="700">Aarambh</text>
+      <text x="84" y="215" font-size="44" fill="#ffd166">आरंभ · a beginning</text>
+      <text x="84" y="295" font-size="36">Tell us your work.</text>
+      <text x="84" y="343" font-size="36">We help set up your Claude skills.</text>
+      <text x="84" y="482" font-size="28" fill="#cfc9ee">English  ·  हिन्दी  ·  मराठी</text>
+    </g>
+  </g>
+</svg>

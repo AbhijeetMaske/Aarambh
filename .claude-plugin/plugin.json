@@ -1,7 +1,7 @@
 {
   "name": "aarambh",
-  "description": "Beginner-friendly skills for non-technical people, with multilanguage support.",
-  "version": "0.2.0",
+  "description": "Asks your profession and helps you set up Claude skills for your work, in multiple languages.",
+  "version": "0.3.0",
   "author": { "name": "AbhijeetMaske" },
   "repository": "https://github.com/AbhijeetMaske/Aarambh"
 }
