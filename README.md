@@ -8,6 +8,7 @@ Claude skills for non-technical beginners, with multilanguage support.
 | Skill | What it does | Languages |
 |---|---|---|
 | [aarambh](skills/aarambh/SKILL.md) | Guides a beginner through any task, one step at a time | English, हिन्दी, मराठी |
+| [ai-tools](skills/ai-tools/SKILL.md) | Teaches a beginner to use AI tools well and safely | English, हिन्दी, मराठी |
 
 ## Install
 
@@ -16,7 +17,7 @@ These steps need access to this repository.
 ### Claude app (easiest)
 
 1. On this page, click **Code**, then **Download ZIP**, and unzip the file.
-2. Compress the `skills/aarambh` folder into its own ZIP file.
+2. Compress a folder inside `skills` (for example `skills/aarambh`) into its own ZIP file. Repeat for each skill you want.
 3. In Claude, open the skills section of the settings and upload that ZIP.
 4. Type: `aarambh, help me get started`
 
