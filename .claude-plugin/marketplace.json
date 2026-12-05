@@ -1,5 +1,6 @@
 {
   "name": "aarambh",
+  "description": "Beginner-friendly Claude skills with multilanguage support.",
   "owner": { "name": "AbhijeetMaske" },
   "plugins": [
     {
