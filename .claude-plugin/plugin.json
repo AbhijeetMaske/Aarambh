@@ -2,6 +2,7 @@
   "name": "aarambh",
   "description": "Asks your profession and helps you set up Claude skills for your work, in multiple languages.",
   "version": "0.3.0",
+  "license": "MIT",
   "author": { "name": "AbhijeetMaske" },
   "repository": "https://github.com/AbhijeetMaske/Aarambh"
 }

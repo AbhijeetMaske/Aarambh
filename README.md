@@ -40,8 +40,6 @@ An example of how it can go:
 
 ## Install
 
-> This repository is private, so these steps work only for people who have been given access.
-
 ### Claude app
 
 1. On this page, click **Code**, then **Download ZIP**.
@@ -147,3 +145,7 @@ Aarambh/
 
 **Add a profession:** add a row to
 [professions.md](skills/aarambh/references/professions.md) and to the table above.
+
+## License
+
+[MIT](LICENSE)
