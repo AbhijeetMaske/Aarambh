@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cover.png" alt="Aarambh (आरंभ), your beginning with Claude, surrounded by the word for beginning in many languages." width="100%">
+  <img src="assets/cover.png" alt="Aarambh (आरंभ): a person steps through a doorway of light. Step into your beginning." width="100%">
 </p>
 
 # Aarambh (आरंभ)
